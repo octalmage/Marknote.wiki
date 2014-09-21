@@ -1,4 +1,6 @@
 ## Table of contents
 
-* [Building Marknote](Building)
-* [Syntax](Syntax)
+* For Users
+    * [Syntax](Syntax)
+* For Developers
+    * [Building Marknote](Building)
