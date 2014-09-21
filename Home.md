@@ -1,1 +1,4 @@
-Welcome to the Marknote wiki!
+## Table of contents
+
+* [Building Marknote](Building)
+* [Syntax](Syntax)
