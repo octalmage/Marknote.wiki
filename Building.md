@@ -6,7 +6,7 @@ For example:
 git clone https://github.com/octalmage/Marknote.git
 cd Marknote
 npm install
-grunt built
+grunt build
 ```
 
 This will create binaries for Mac, Windows, and Linux (64bit) in the build/ directory. 
