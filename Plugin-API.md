@@ -4,6 +4,8 @@ On Mac the directory is inside the app:
 
 `Marknote.app/Contents/Resources/app.nw/plugins`
 
+Create the directory if it doesn't exist. 
+
 ## Events
 
 ### `apiready`
