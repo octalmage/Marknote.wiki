@@ -1,7 +1,13 @@
+Place JavaScript files in the /plugins/ directory in the root of the app and they'll get loaded when the app is opened. 
+
+On Mac the directory is inside the app:
+
+`Marknote.app/Contents/Resources/app.nw/plugins`
+
 ## Events
 
 ### `apiready`
-Fired when the app has finished loading. 
+Fired when the app has finished loading. Wait for this event before calling any Marknote functions. 
 
 ### `noteloaded`
 Fired when a note has finished loading. 
@@ -31,11 +37,16 @@ Name         |Description
 -------------|------------
 note         | ID of the note being displayed. 
 
+## Examples 
 
+**Log note ID on note switch.**
 
-
-
-
-api.emit("", {note: current});
-api.emit("", {note: current});
-api.emit("noteloaded", {note: current, previousnote: oldnote});
+```
+api.on("apiready", function()
+{
+	api.on("noteloaded", function(e)
+	{
+		console.log(e.note);
+	});
+});
+```
