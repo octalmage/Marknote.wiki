@@ -5,3 +5,4 @@
     * [Hotkeys](Hotkeys)
 * For Developers
     * [Building Marknote](Building)
+    * [Plugin API](Plugin-API)
