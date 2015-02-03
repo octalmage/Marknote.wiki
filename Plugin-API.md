@@ -39,6 +39,46 @@ Name         |Description
 -------------|------------
 note         | ID of the note being displayed. 
 
+## Functions
+
+### `displayShowing()`
+
+Returns true if a note is showing, false if the editor is showing. 
+
+### `getNoteTitle(id)`
+
+Generates and returns the title for a note. 
+
+### `createNote(content)`
+
+Creates a new note from markdown in the background. 
+
+### `loadNote(id, select)`
+
+Loads a note, if select is true the note is highlighted. 
+
+If select isn't defined, it defaults to true. 
+
+### `deleteNote(id)`
+
+Deletes a note. 
+
+### `duplicateNote(id)`
+
+Duplicates a note. 
+
+### `saveNotes()`
+
+Saves the notes to localStorage, and if syncing is enabled to the cloud. 
+
+### `display()`
+
+Switches to the rendered display. 
+
+### `edit()`
+
+Opens the markdown editor. 
+
 ## Examples 
 
 **Log note ID on note switch.**
