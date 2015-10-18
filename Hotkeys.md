@@ -18,7 +18,7 @@ Currently you have to close and reopen the search box for a new keyword.
 
 ### Navigation
 
-**Up/Down Arrows** - Moves to the next or previous note. _Since v0.4.4_.
+~~**Up/Down Arrows** - Moves to the next or previous note. _Since v0.4.4_.~~ Removed in v0.5.5.
 
 ### Developers
 
